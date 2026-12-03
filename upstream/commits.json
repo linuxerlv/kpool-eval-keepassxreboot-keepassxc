@@ -1,0 +1,2462 @@
+[
+  {
+    "sha": "2bc4c186808a877226d3ec5bc1ed247d0dccc70e",
+    "node_id": "C_kwDOAySVmtoAKDJiYzRjMTg2ODA4YTg3NzIyNmQzZWM1YmMxZWQyNDdkMGRjY2M3MGU",
+    "commit": {
+      "author": {
+        "name": "Jerry Jacobs",
+        "email": "xor-gate@users.noreply.github.com",
+        "date": "2026-12-02T04:32:39Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-02T04:32:39Z"
+      },
+      "message": "Docs: Add note about AutoOpen skipping (#14183)\n\n\n\n---------\n\nCo-authored-by: Jonathan White <support@dmapps.us>",
+      "tree": {
+        "sha": "e663af9f6d07a0eed55f9bed4b22b52f6bccc0aa",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/e663af9f6d07a0eed55f9bed4b22b52f6bccc0aa"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/2bc4c186808a877226d3ec5bc1ed247d0dccc70e",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrD59nCRC1aQ7uu5UhlAAANskQAGVASaokfzRZPGvCCcpvVvt4\nhOd7BxO4heVOuJFfyeUUwNTQYSOMDipsPg5vmZfOcYDhrdxj+Dvdi87takUKPAsk\nMULDpFMT3zpzgH3lQGPJtFtpSXZN5ZeAy0nlgw3PGvmwAQUZSd3orcJKOJRO/IFj\nPiiT5I+LGqmMJAAAT/HljNjxFzEI1Kipg1N+BaUhjz7nXA6VieW9wigoMcZCxM9u\nmDe/qZ1T9BParVRqjH0ttfW0ffRDuOtso/RJd//NutPNaGzUjZzUfTRSzPcpZMWw\npPOE48cbX8cEM0bs65Q3VlIKGVmiaEFnOG9OftxARelvO6knR9zztg8r9ScNDXXp\n9aY0xHpx/vSKqGa4PYF4yli3ncg14pLybAHZk43n920PBbcAyhSgA/5b2CfygqDy\n62bqKGm/ZeGETMvS0xehzN9XPPijVXz4uxRWzm3Q5rTNgzz3iEU7uSyJRHs9ugjh\nFXV14qLCS/kb/DNo/O8+y3cS6765UvNEv8DpqgaKYjV0/EvZpipIQer9u94rYrcG\nt4I5xT4um5Rj/pWfb3PWTXnjmBM3HHEdtseIDyzlVMRACqXHtXbAOopwg20PiSqF\nv/Mq4GIi4UCQ2Um6kLwQMPMutwt4Gj5nGJe7T1VhsOndKKdSV8qAYbNrsMXTemMb\notG6EdAm5zwmU2ZvxY1w\n=JLA/\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree e663af9f6d07a0eed55f9bed4b22b52f6bccc0aa\nparent c8a1b8c2818c1b7b00b86cc006d32a9052d0580d\nauthor Jerry Jacobs <xor-gate@users.noreply.github.com> 1796185959 +0100\ncommitter GitHub <noreply@github.com> 1796185959 -0500\n\nDocs: Add note about AutoOpen skipping (#14183)\n\n\n\n---------\n\nCo-authored-by: Jonathan White <support@dmapps.us>",
+        "verified_at": "2026-12-02T04:32:39Z"
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/2bc4c186808a877226d3ec5bc1ed247d0dccc70e",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/2bc4c186808a877226d3ec5bc1ed247d0dccc70e",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/2bc4c186808a877226d3ec5bc1ed247d0dccc70e/comments",
+    "author": {
+      "login": "xor-gate",
+      "id": 1050166,
+      "node_id": "MDQ6VXNlcjEwNTAxNjY=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1050166?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/xor-gate",
+      "html_url": "https://github.com/xor-gate",
+      "followers_url": "https://api.github.com/users/xor-gate/followers",
+      "following_url": "https://api.github.com/users/xor-gate/following{/other_user}",
+      "gists_url": "https://api.github.com/users/xor-gate/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/xor-gate/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/xor-gate/subscriptions",
+      "organizations_url": "https://api.github.com/users/xor-gate/orgs",
+      "repos_url": "https://api.github.com/users/xor-gate/repos",
+      "events_url": "https://api.github.com/users/xor-gate/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/xor-gate/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "c8a1b8c2818c1b7b00b86cc006d32a9052d0580d",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/c8a1b8c2818c1b7b00b86cc006d32a9052d0580d",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/c8a1b8c2818c1b7b00b86cc006d32a9052d0580d"
+      }
+    ]
+  },
+  {
+    "sha": "c8a1b8c2818c1b7b00b86cc006d32a9052d0580d",
+    "node_id": "C_kwDOAySVmtoAKGM4YTFiOGMyODE4YzFiN2IwMGI4NmNjMDA2ZDMyYTkwNTJkMDU4MGQ",
+    "commit": {
+      "author": {
+        "name": "Litschi21",
+        "email": "102875147+Litschi21@users.noreply.github.com",
+        "date": "2026-11-30T11:32:15Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-30T11:32:15Z"
+      },
+      "message": "Add checkbox to exclude expired entries in HIBP report (#13726)\n\n\n---------\n\nCo-authored-by: Jonathan White <support@dmapps.us>",
+      "tree": {
+        "sha": "047828693a1bd0fe776f177758446a9075efda9a",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/047828693a1bd0fe776f177758446a9075efda9a"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/c8a1b8c2818c1b7b00b86cc006d32a9052d0580d",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDV6/CRC1aQ7uu5UhlAAAMrAQAJ/Kf+ba91x2zK0f2WR3+aWe\nTv9lzaZxl2oPm+4xu5bTJEH2L9jh41YsZYqpyvfDwAJQ6OXrcWthbBqWEG1l7yQK\n+1xmV3hKk7oXQNHvPiZwVzxdZ67EPHTm+NYV0/S0RxMw7nB/y/O0HtwVGrxC83Wo\nHFMIQP+wxfSvuFSM9V73CsW6ENzZ5ogpEr6OLVG91niSzS3uGVFLC22xwLSeWO8/\nzVvY3Oi8oMSvPLtS9Cbp1kClrW4btPWCdFSvJhqJ2umBVDz7/Bda2F/8ADeVFpfV\n2aTLvd6S2sHj8cZcOo92Vlw2v2+q+eXDzJ8WaUCkyQ+PDy654PnLtYbbvcl6bcBy\nD3jWxykISdA+QGgB4tkkmro0SZMaXBMaJgNhfBS5jwBgg+E9V57c1h+sv/YyA3Fo\n6aLH+1wClBlmI4Mi3c4v42n6yzmuFjeeWEh64KXlnfVlwWl5qq0uvEr1sY0p97cL\n4WcY0scq1vQ5mE9LLIp2A9AkqMTs7BL1OAWNd/9MfjqapsO6+9fe8IbMPTzAZy7A\nIUEEWSYcQiBpdB/wHY15kAJCmVNoc+Ac+EqGSQLLn85UarC8pFD04DIblYAlGvLG\nrk6MSs/f1zkDiiF0Z1fI3FaQKWWa+CTDa07p7sWX/3vYARpPGqUfB/ULrusHDY0F\nZe7UMS3fRnWp8MOJh0+/\n=VYdv\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 047828693a1bd0fe776f177758446a9075efda9a\nparent 50e2a47df3b614674fe8e9a63468707caa39a93a\nauthor Litschi21 <102875147+Litschi21@users.noreply.github.com> 1796038335 +0100\ncommitter GitHub <noreply@github.com> 1796038335 -0500\n\nAdd checkbox to exclude expired entries in HIBP report (#13726)\n\n\n---------\n\nCo-authored-by: Jonathan White <support@dmapps.us>",
+        "verified_at": "2026-11-30T11:32:15Z"
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/c8a1b8c2818c1b7b00b86cc006d32a9052d0580d",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/c8a1b8c2818c1b7b00b86cc006d32a9052d0580d",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/c8a1b8c2818c1b7b00b86cc006d32a9052d0580d/comments",
+    "author": {
+      "login": "Litschi21",
+      "id": 102875147,
+      "node_id": "U_kgDOBiHACw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/102875147?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Litschi21",
+      "html_url": "https://github.com/Litschi21",
+      "followers_url": "https://api.github.com/users/Litschi21/followers",
+      "following_url": "https://api.github.com/users/Litschi21/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Litschi21/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Litschi21/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Litschi21/subscriptions",
+      "organizations_url": "https://api.github.com/users/Litschi21/orgs",
+      "repos_url": "https://api.github.com/users/Litschi21/repos",
+      "events_url": "https://api.github.com/users/Litschi21/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Litschi21/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "50e2a47df3b614674fe8e9a63468707caa39a93a",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/50e2a47df3b614674fe8e9a63468707caa39a93a",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/50e2a47df3b614674fe8e9a63468707caa39a93a"
+      }
+    ]
+  },
+  {
+    "sha": "50e2a47df3b614674fe8e9a63468707caa39a93a",
+    "node_id": "C_kwDOAySVmtoAKDUwZTJhNDdkZjNiNjE0Njc0ZmU4ZTlhNjM0Njg3MDdjYWEzOWE5M2E",
+    "commit": {
+      "author": {
+        "name": "moritzthecat",
+        "email": "3109519+moritzthecat@users.noreply.github.com",
+        "date": "2026-11-30T11:31:42Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-30T11:31:42Z"
+      },
+      "message": "Remote sync: show script error output in the failure message (#13779)\n\n- Append the script's stderr (fallback stdout, capped at 500 chars) to\n  download/upload error messages so the actual failure reason is visible\n  (e.g. 'NAS share not connected: /Volumes/...').\n- Sync error messages now stay visible until closed instead of\n  auto-hiding, so the detail can actually be read.\n- Do not attempt an upload after a failed download (previously an upload\n  with an empty temp path was attempted, masking the real download error).\n- Tests: MockRemoteProcess gains configurable exit code/error output;\n  new TestGui::testRemoteSyncErrorDetail.\n\n---------\n\nCo-authored-by: moritzthecat <moritzthecat@users.noreply.github.com>\nCo-authored-by: droidmonkey <2809491+droidmonkey@users.noreply.github.com>",
+      "tree": {
+        "sha": "f70a4f3ee11e4fa13778b6bb80b7b29372c93b82",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/f70a4f3ee11e4fa13778b6bb80b7b29372c93b82"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/50e2a47df3b614674fe8e9a63468707caa39a93a",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDV6eCRC1aQ7uu5UhlAAAcigQAAHcYAMPy3oVXzjqwa2RYCDL\no08veyVnYf9Sy92W8/RAmRdlOa3AP6i+8sWImgWFgkJ++z9CTkaIHl4H4FCx04ji\n8JJxQ9iAfjWgAlJL7p/ZAawS1uHWLV659ViHpW19UoClD33kIAbOZxGR6eYq8tik\npX+Wab6aAddUf/cCZgNzREtTD25WHWJojAx7rYo7oMva50JgQD0qe2UgyLiXpNl+\nnxk83RHF0HrwvIdTB6zeffVbXMmPgQTbxnRh/PHbvE8vTZbck4BRf8NWVTOLIfKZ\nci9WXWHKa9mS0+MO0n5eDlWtJWWbBgH91VbxfQqCMHl7aMrylrRiP22lzX4/vj2X\nKacCQgcnUpNgn8VkPlxfHNTMeFoIo5NI77wMU4XK8wTGJw/3OphBXD0erxaLyQJn\nwRZlKqXYrELOHmH/SbrpSgjtvGZ78f0JXo7V1T8u2PSlhBQdUFEChorx4hGkdS+s\nOf4Zk9H4e+ApLP+ncBaCmod93AhmXY1E6kNroduaMoj2tIHkYQYdk/0rs54K3Lph\np8aQMTiatI4+Z43KFMfca/UdX8kd8prwrT5ws0rCLvZBZLnCNRDkzx1oy0L/9JH9\nI8+Yh3LUVD5dsQ7SEa1vP8k9bddgiephSaBU6oT77y9YlIcOpIIGBsd8TmPDvsJP\nkatGcmwiQrsptWFo0/K8\n=QYP2\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree f70a4f3ee11e4fa13778b6bb80b7b29372c93b82\nparent 4c366eed10ce2486221c32319d13d97b228aa817\nauthor moritzthecat <3109519+moritzthecat@users.noreply.github.com> 1796038302 +0100\ncommitter GitHub <noreply@github.com> 1796038302 -0500\n\nRemote sync: show script error output in the failure message (#13779)\n\n- Append the script's stderr (fallback stdout, capped at 500 chars) to\n  download/upload error messages so the actual failure reason is visible\n  (e.g. 'NAS share not connected: /Volumes/...').\n- Sync error messages now stay visible until closed instead of\n  auto-hiding, so the detail can actually be read.\n- Do not attempt an upload after a failed download (previously an upload\n  with an empty temp path was attempted, masking the real download error).\n- Tests: MockRemoteProcess gains configurable exit code/error output;\n  new TestGui::testRemoteSyncErrorDetail.\n\n---------\n\nCo-authored-by: moritzthecat <moritzthecat@users.noreply.github.com>\nCo-authored-by: droidmonkey <2809491+droidmonkey@users.noreply.github.com>",
+        "verified_at": "2026-11-30T11:31:42Z"
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/50e2a47df3b614674fe8e9a63468707caa39a93a",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/50e2a47df3b614674fe8e9a63468707caa39a93a",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/50e2a47df3b614674fe8e9a63468707caa39a93a/comments",
+    "author": {
+      "login": "moritzthecat",
+      "id": 3109519,
+      "node_id": "MDQ6VXNlcjMxMDk1MTk=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3109519?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/moritzthecat",
+      "html_url": "https://github.com/moritzthecat",
+      "followers_url": "https://api.github.com/users/moritzthecat/followers",
+      "following_url": "https://api.github.com/users/moritzthecat/following{/other_user}",
+      "gists_url": "https://api.github.com/users/moritzthecat/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/moritzthecat/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/moritzthecat/subscriptions",
+      "organizations_url": "https://api.github.com/users/moritzthecat/orgs",
+      "repos_url": "https://api.github.com/users/moritzthecat/repos",
+      "events_url": "https://api.github.com/users/moritzthecat/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/moritzthecat/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4c366eed10ce2486221c32319d13d97b228aa817",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/4c366eed10ce2486221c32319d13d97b228aa817",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/4c366eed10ce2486221c32319d13d97b228aa817"
+      }
+    ]
+  },
+  {
+    "sha": "4c366eed10ce2486221c32319d13d97b228aa817",
+    "node_id": "C_kwDOAySVmtoAKDRjMzY2ZWVkMTBjZTI0ODYyMjFjMzIzMTlkMTNkOTdiMjI4YWE4MTc",
+    "commit": {
+      "author": {
+        "name": "Oleksii Khomchenko",
+        "email": "akhomchenko@gmail.com",
+        "date": "2026-11-30T11:31:07Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-30T11:31:07Z"
+      },
+      "message": "Fix Protect checkbox clicks in macOS Classic theme (#13800)\n\nRemove the margins that misalign the visible checkbox square and its\nclickable area.",
+      "tree": {
+        "sha": "cf085b97e8c23d6e1d38fa700fd05008cbd88b3d",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/cf085b97e8c23d6e1d38fa700fd05008cbd88b3d"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/4c366eed10ce2486221c32319d13d97b228aa817",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDV57CRC1aQ7uu5UhlAAA2UcQAAoninnocqkuKG9rU5avIlVm\n+HODNbmu7vdzOepDwAowes/23GwSUio79PgCOei6fuhEFinZk/3G9GvHculwgBDS\n3LA+7vlt2E4mg9QNmGdqP/SUJs1+6730OzwyKERFsZhLE6FkgRIkZZRdubZ0+Ypg\nkwCYlTBO941EY5svvELxtPGyLi1RMhcNOMSYLsqwN/z9S/FLzfrIgi2ofeYLeMcH\nk7XnVXriIcqiyD50gM12sHcJlAPdANHYGS79Gu2Tqcu7+y9pNi7I7MRb9UQ9104j\nXMUmi/NqY3v+IoqsP771CBAZ/lo4grY9uD3eCZRsci+tm+Le6g3iAbjiuki8Cpdr\nqlIscSdKjQWDtqpHglnqif5eFtl+s4szrpQOqsfIyPVC+7xk/sI/ZrNaQ621r2Q8\nk+FNTJMfEjyBS2Adof6wsdqa8+2cdxO4Zqp2ORs8g/eYLlsWzeG6UMlFYh1xMHiJ\n747TjQm0pWALcCE9vq4Mx6yqTyuairPao3JLHgIxsmod8IE8W30i+BIujQSuz+DU\nGF58XLOPsG5f64f8C4QGRBiWarNWoFxktdZT8gvhkuodgx0ZH/jBI1E6lpyc3s3R\nbzc8e+EyASSBPWMakvmFj6lhSJPTIYpT4tWRwNlZ6BwPmfEM9bk2ZFgTKD2rhmdX\n2TWgfqUIamkwkA3b2SF2\n=rcjT\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree cf085b97e8c23d6e1d38fa700fd05008cbd88b3d\nparent 1abf760fc970ecc280fe0b69d9dd439e63d4ae8c\nauthor Oleksii Khomchenko <akhomchenko@gmail.com> 1796038267 -0800\ncommitter GitHub <noreply@github.com> 1796038267 -0500\n\nFix Protect checkbox clicks in macOS Classic theme (#13800)\n\nRemove the margins that misalign the visible checkbox square and its\nclickable area.",
+        "verified_at": "2026-11-30T11:31:07Z"
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/4c366eed10ce2486221c32319d13d97b228aa817",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/4c366eed10ce2486221c32319d13d97b228aa817",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/4c366eed10ce2486221c32319d13d97b228aa817/comments",
+    "author": {
+      "login": "akhomchenko",
+      "id": 1894766,
+      "node_id": "MDQ6VXNlcjE4OTQ3NjY=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1894766?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/akhomchenko",
+      "html_url": "https://github.com/akhomchenko",
+      "followers_url": "https://api.github.com/users/akhomchenko/followers",
+      "following_url": "https://api.github.com/users/akhomchenko/following{/other_user}",
+      "gists_url": "https://api.github.com/users/akhomchenko/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/akhomchenko/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/akhomchenko/subscriptions",
+      "organizations_url": "https://api.github.com/users/akhomchenko/orgs",
+      "repos_url": "https://api.github.com/users/akhomchenko/repos",
+      "events_url": "https://api.github.com/users/akhomchenko/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/akhomchenko/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "1abf760fc970ecc280fe0b69d9dd439e63d4ae8c",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/1abf760fc970ecc280fe0b69d9dd439e63d4ae8c",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/1abf760fc970ecc280fe0b69d9dd439e63d4ae8c"
+      }
+    ]
+  },
+  {
+    "sha": "1abf760fc970ecc280fe0b69d9dd439e63d4ae8c",
+    "node_id": "C_kwDOAySVmtoAKDFhYmY3NjBmYzk3MGVjYzI4MGZlMGI2OWQ5ZGQ0MzllNjNkNGFlOGM",
+    "commit": {
+      "author": {
+        "name": "Litschi21",
+        "email": "102875147+Litschi21@users.noreply.github.com",
+        "date": "2026-11-30T11:30:47Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-30T11:30:47Z"
+      },
+      "message": "Skip expired autoopen items (#13922)\n\nWhen an entry in the autoopen folder is marked expired, no longer execute autoopen.",
+      "tree": {
+        "sha": "112babdeed04b8e352f4524d21dd4599ce74cfa1",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/112babdeed04b8e352f4524d21dd4599ce74cfa1"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/1abf760fc970ecc280fe0b69d9dd439e63d4ae8c",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDV5nCRC1aQ7uu5UhlAAAt80QAGJQrdAsoF3EL8+PcD861ecF\nFA1NXw8bAr1ozTQ/6qrXeRS5+CDemy66EvShUC5+PrtuPIP9NZcPypK/hX2T2/to\ntgXtPYWLfJE06CPbYOZKpWDPvKm0L80A7NIQlUxhg39PuhB0KSczKXQjAWevv9me\nKXCjnli3nKNEVeJB4D8CBO2nKmOdq9eEqSLUWf7kVyRS8YiC6Qlzl/2B6/EykWxS\n83UGPzjU9DpV1UrV0llEEe9wEMzce+/uNW+/EMoNEUAoZ568sfzKY92xPfoYb7bC\nquf0OLbHTbvbhDMejtlkrFWMfYQ760B5hQRzoBOOvAfgvIstahuIgl1eiK/ztKRb\nRmAseDPBJWTkYp33KG0jYiK9KdGktZb8gNwus4enGF5YtUVTcqF0aiKvpanfHc7Y\nSqwe1Fys7AS0VgAhWkQ2Gw21HdV1UU5oQRd4gxx0BP36rs0Q7VTeaQFhZDrkCO4B\nCvUy+tABBp9cI7TyzPNh4SefVA2X16dBp53jL/Y6yI2E7T2zvWOfnipWo/oyqhSY\n22PQPxSSWf1EJj8WZ5KmuMTug/B1F5pNGqermglxMyV03lC4cZc3KYe4XIY3vETk\ns3yH634WR14fo7eGOaU0dneLhRJktHZGjf8s6MUA5iXuB61tLvXCc/nyegD2Et0i\n5dsriBrSyZeAfLGJ2C5Y\n=PNRU\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 112babdeed04b8e352f4524d21dd4599ce74cfa1\nparent e9dc281454a12b0296f173035d9c1b8af25520c8\nauthor Litschi21 <102875147+Litschi21@users.noreply.github.com> 1796038247 +0100\ncommitter GitHub <noreply@github.com> 1796038247 -0500\n\nSkip expired autoopen items (#13922)\n\nWhen an entry in the autoopen folder is marked expired, no longer execute autoopen.",
+        "verified_at": "2026-11-30T11:30:47Z"
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/1abf760fc970ecc280fe0b69d9dd439e63d4ae8c",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/1abf760fc970ecc280fe0b69d9dd439e63d4ae8c",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/1abf760fc970ecc280fe0b69d9dd439e63d4ae8c/comments",
+    "author": {
+      "login": "Litschi21",
+      "id": 102875147,
+      "node_id": "U_kgDOBiHACw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/102875147?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Litschi21",
+      "html_url": "https://github.com/Litschi21",
+      "followers_url": "https://api.github.com/users/Litschi21/followers",
+      "following_url": "https://api.github.com/users/Litschi21/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Litschi21/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Litschi21/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Litschi21/subscriptions",
+      "organizations_url": "https://api.github.com/users/Litschi21/orgs",
+      "repos_url": "https://api.github.com/users/Litschi21/repos",
+      "events_url": "https://api.github.com/users/Litschi21/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Litschi21/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e9dc281454a12b0296f173035d9c1b8af25520c8",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/e9dc281454a12b0296f173035d9c1b8af25520c8",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/e9dc281454a12b0296f173035d9c1b8af25520c8"
+      }
+    ]
+  },
+  {
+    "sha": "e9dc281454a12b0296f173035d9c1b8af25520c8",
+    "node_id": "C_kwDOAySVmtoAKGU5ZGMyODE0NTRhMTJiMDI5NmYxNzMwMzVkOWMxYjhhZjI1NTIwYzg",
+    "commit": {
+      "author": {
+        "name": "Litschi21",
+        "email": "102875147+Litschi21@users.noreply.github.com",
+        "date": "2026-11-30T03:07:41Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-30T03:07:41Z"
+      },
+      "message": "Set StartupNotify=true in Desktop file (#13958)",
+      "tree": {
+        "sha": "f682bec45aae64fea1e0507a459e67c3f9db921a",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/f682bec45aae64fea1e0507a459e67c3f9db921a"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/e9dc281454a12b0296f173035d9c1b8af25520c8",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDOh9CRC1aQ7uu5UhlAAADLAQAEj5AjLsZYChbAIuoYb/1uTN\nb19NMexVND8n24H8vBzkSuhK+kXFvsvSaXeGb9fjx7YemrEOvjallkqFWbrGRDDe\n7QUQzc2YYLz5dCNbJuqqlcyIw2Fl27qbXJzcySWrpv6k+qV6TE5UEzGf9u0bRKKb\nDErCXcuwdbFWDjWHU9C82we28elcZUqQmNJheTHjTaytXEij5moXpoGeqhpmGtHu\n89mN62WX3aWEj+8f0a6CLSW5TOaseEx/QxwfNERzEM0jnvlj5JvIlqZLA3DJFdMV\nD1oreRf93HDaYtqNuGKPsgLNoqx5VhZDpgALv6DlYIkkjo50JpGoXK25J8dWEYJK\nuNEE7chn0Sofke/nr5g6xsImXlXLfzr9QwjSRWcJH6i9ByrsVE//agtBWbube0bl\nZGxOryeUbG2IYHqmV3NK1pN1Kv5Rgd6hJPGNA1N3ceDcN13RF10c9jIdmgw75NJo\nAw2U/gHd8ld9PtKyh4q1UDye0g1khot+xoRVtDvzx2v7l/U1XAH+jPYZmm7k2Knk\nJGL/F9Gts7G0KD0q3dLLGYLA7DJ8UeKnauasLPuuo0rcBqQ93I3cbaKbH0QUsimh\npVn1Bxul73sustOSvimX0gAlV/eSQBmxRZmbcD2nsgpYk1nH6i39A+ywmxpzWJcs\nyQvhipZIQydOTE4BwLl7\n=KuZp\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree f682bec45aae64fea1e0507a459e67c3f9db921a\nparent 6b90357ac24d9c5454b4b4c12112844423ba628c\nauthor Litschi21 <102875147+Litschi21@users.noreply.github.com> 1796008061 +0100\ncommitter GitHub <noreply@github.com> 1796008061 -0500\n\nSet StartupNotify=true in Desktop file (#13958)",
+        "verified_at": "2026-11-30T03:07:41Z"
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/e9dc281454a12b0296f173035d9c1b8af25520c8",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/e9dc281454a12b0296f173035d9c1b8af25520c8",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/e9dc281454a12b0296f173035d9c1b8af25520c8/comments",
+    "author": {
+      "login": "Litschi21",
+      "id": 102875147,
+      "node_id": "U_kgDOBiHACw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/102875147?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Litschi21",
+      "html_url": "https://github.com/Litschi21",
+      "followers_url": "https://api.github.com/users/Litschi21/followers",
+      "following_url": "https://api.github.com/users/Litschi21/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Litschi21/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Litschi21/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Litschi21/subscriptions",
+      "organizations_url": "https://api.github.com/users/Litschi21/orgs",
+      "repos_url": "https://api.github.com/users/Litschi21/repos",
+      "events_url": "https://api.github.com/users/Litschi21/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Litschi21/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6b90357ac24d9c5454b4b4c12112844423ba628c",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/6b90357ac24d9c5454b4b4c12112844423ba628c",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/6b90357ac24d9c5454b4b4c12112844423ba628c"
+      }
+    ]
+  },
+  {
+    "sha": "6b90357ac24d9c5454b4b4c12112844423ba628c",
+    "node_id": "C_kwDOAySVmtoAKDZiOTAzNTdhYzI0ZDljNTQ1NGI0YjRjMTIxMTI4NDQ0MjNiYTYyOGM",
+    "commit": {
+      "author": {
+        "name": "Sven Strickroth",
+        "email": "email@cs-ware.de",
+        "date": "2026-11-30T03:07:19Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-30T03:07:19Z"
+      },
+      "message": "Resolve placeholders as done e.g. in PasskeyImportDialog (#14054)\n\n\n\n---------\n\nSigned-off-by: Sven Strickroth <email@cs-ware.de>\nCo-authored-by: droidmonkey <2809491+droidmonkey@users.noreply.github.com>",
+      "tree": {
+        "sha": "0aceb611d5cc827d29361c6d29386ed29c84b9b5",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/0aceb611d5cc827d29361c6d29386ed29c84b9b5"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/6b90357ac24d9c5454b4b4c12112844423ba628c",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDOhnCRC1aQ7uu5UhlAAAAo4QAKpFUtqKvR0wKDe17w7r/Y4s\nN02Wv9nXTKlFP724FrW0WKEZ5wR0HQNBffeczw+3Y9mMHRUoDiLxftYqxS0Lx4LH\nEt82rKtOY3dwyCO7ygZqmyBdpWFNUq7I9u+sXCl6Yyp2P+hSaARU4u6K8OrCW//y\nhbkEpHcEfIx88wZkVA+kuF3uSADoeU4So89bEaAw41DZwn4/2CHJb8fFj67uHxId\n10cERG/sx+5mZJtRFF4naJQU5+Q/iL4/98LcXAvjaoFsMlV2djz06Fp2VDuW2UsI\nLyac98NteTQzs6WQlcf/HH7unTXluwi47JQud9q6hc4+48T5SJRzSsSxQR+Tub21\neU4zfCd9KIHsfqtOX5UW7r+QQtF6rf0Ltf0v0rW2PElw2/mIpUIjnbUDQJals8/F\nXCHTQ9uA2zS1sfELOThenDrlENIggOAsOA4APJqVZVsjY/qysxV4Bg4aQIIqfCjD\ncWG7X7QVIB5SfHojJ2Un3kgu8Iqy0tHVUWh/DYb0h1B9dyuffIB02N/1wQIPSLZW\nI4FQ/rmzQdkkkRWg4PVRc8WGoitJxvI14IJ4SizsTD/5YsjrUrDbnNLiROfLqix4\nHfT+gOFhToeYcNGjZsNPxs8IMsQsY2qGEy7FfASAqdbIjXOtUpzaEeJBRK+j66nP\nXeOabsZejCrAJemqshom\n=oP6B\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 0aceb611d5cc827d29361c6d29386ed29c84b9b5\nparent f1c134ab14e41836683e6743becad7f7144e575c\nauthor Sven Strickroth <email@cs-ware.de> 1796008039 +0100\ncommitter GitHub <noreply@github.com> 1796008039 -0500\n\nResolve placeholders as done e.g. in PasskeyImportDialog (#14054)\n\n\n\n---------\n\nSigned-off-by: Sven Strickroth <email@cs-ware.de>\nCo-authored-by: droidmonkey <2809491+droidmonkey@users.noreply.github.com>",
+        "verified_at": "2026-11-30T03:07:19Z"
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/6b90357ac24d9c5454b4b4c12112844423ba628c",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/6b90357ac24d9c5454b4b4c12112844423ba628c",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/6b90357ac24d9c5454b4b4c12112844423ba628c/comments",
+    "author": {
+      "login": "csware",
+      "id": 428133,
+      "node_id": "MDQ6VXNlcjQyODEzMw==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/428133?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/csware",
+      "html_url": "https://github.com/csware",
+      "followers_url": "https://api.github.com/users/csware/followers",
+      "following_url": "https://api.github.com/users/csware/following{/other_user}",
+      "gists_url": "https://api.github.com/users/csware/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/csware/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/csware/subscriptions",
+      "organizations_url": "https://api.github.com/users/csware/orgs",
+      "repos_url": "https://api.github.com/users/csware/repos",
+      "events_url": "https://api.github.com/users/csware/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/csware/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f1c134ab14e41836683e6743becad7f7144e575c",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/f1c134ab14e41836683e6743becad7f7144e575c",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/f1c134ab14e41836683e6743becad7f7144e575c"
+      }
+    ]
+  },
+  {
+    "sha": "f1c134ab14e41836683e6743becad7f7144e575c",
+    "node_id": "C_kwDOAySVmtoAKGYxYzEzNGFiMTRlNDE4MzY2ODNlNjc0M2JlY2FkN2Y3MTQ0ZTU3NWM",
+    "commit": {
+      "author": {
+        "name": "ZainnQureshii",
+        "email": "43629888+ZainnQureshii@users.noreply.github.com",
+        "date": "2026-11-14T14:33:49Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-30T03:06:24Z"
+      },
+      "message": "Show stored times in local time in reports, preview and health check\n\nDatabase Reports and keepassxc-cli db-info printed the root group's\ncreation time in UTC while Last saved is shown in local time. The group\nexpiry in the preview panel and the Health Check expiry text had the\nsame problem. Convert to local time at these display sites, as the\nentry model and properties widget already do.\n\nFixes #12017\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "30a21d63883d8b0d7f2501813db86a0f119dd9a7",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/30a21d63883d8b0d7f2501813db86a0f119dd9a7"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/f1c134ab14e41836683e6743becad7f7144e575c",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/f1c134ab14e41836683e6743becad7f7144e575c",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/f1c134ab14e41836683e6743becad7f7144e575c",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/f1c134ab14e41836683e6743becad7f7144e575c/comments",
+    "author": {
+      "login": "ZainnQureshii",
+      "id": 43629888,
+      "node_id": "MDQ6VXNlcjQzNjI5ODg4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/43629888?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ZainnQureshii",
+      "html_url": "https://github.com/ZainnQureshii",
+      "followers_url": "https://api.github.com/users/ZainnQureshii/followers",
+      "following_url": "https://api.github.com/users/ZainnQureshii/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ZainnQureshii/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ZainnQureshii/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ZainnQureshii/subscriptions",
+      "organizations_url": "https://api.github.com/users/ZainnQureshii/orgs",
+      "repos_url": "https://api.github.com/users/ZainnQureshii/repos",
+      "events_url": "https://api.github.com/users/ZainnQureshii/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ZainnQureshii/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "312b3fbe0b5d55ecb2d6b62e307d8f247081a88f",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/312b3fbe0b5d55ecb2d6b62e307d8f247081a88f",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/312b3fbe0b5d55ecb2d6b62e307d8f247081a88f"
+      }
+    ]
+  },
+  {
+    "sha": "312b3fbe0b5d55ecb2d6b62e307d8f247081a88f",
+    "node_id": "C_kwDOAySVmtoAKDMxMmIzZmJlMGI1ZDU1ZWNiMmQ2YjYyZTMwN2Q4ZjI0NzA4MWE4OGY",
+    "commit": {
+      "author": {
+        "name": "HomesGH",
+        "email": "55833544+HomesGH@users.noreply.github.com",
+        "date": "2026-11-17T20:43:06Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-30T03:04:48Z"
+      },
+      "message": "Fix field name to allow for \"tags:\"",
+      "tree": {
+        "sha": "a5828db0b8187793115ba6ff9c1aee498f43f064",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/a5828db0b8187793115ba6ff9c1aee498f43f064"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/312b3fbe0b5d55ecb2d6b62e307d8f247081a88f",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/312b3fbe0b5d55ecb2d6b62e307d8f247081a88f",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/312b3fbe0b5d55ecb2d6b62e307d8f247081a88f",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/312b3fbe0b5d55ecb2d6b62e307d8f247081a88f/comments",
+    "author": {
+      "login": "HomesGH",
+      "id": 55833544,
+      "node_id": "MDQ6VXNlcjU1ODMzNTQ0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/55833544?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/HomesGH",
+      "html_url": "https://github.com/HomesGH",
+      "followers_url": "https://api.github.com/users/HomesGH/followers",
+      "following_url": "https://api.github.com/users/HomesGH/following{/other_user}",
+      "gists_url": "https://api.github.com/users/HomesGH/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/HomesGH/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/HomesGH/subscriptions",
+      "organizations_url": "https://api.github.com/users/HomesGH/orgs",
+      "repos_url": "https://api.github.com/users/HomesGH/repos",
+      "events_url": "https://api.github.com/users/HomesGH/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/HomesGH/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "98c810334da539d3cc4671d8c7db8da5d5321459",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/98c810334da539d3cc4671d8c7db8da5d5321459",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/98c810334da539d3cc4671d8c7db8da5d5321459"
+      }
+    ]
+  },
+  {
+    "sha": "98c810334da539d3cc4671d8c7db8da5d5321459",
+    "node_id": "C_kwDOAySVmtoAKDk4YzgxMDMzNGRhNTM5ZDNjYzQ2NzFkOGM3ZGI4ZGE1ZDUzMjE0NTk",
+    "commit": {
+      "author": {
+        "name": "underclockeddev",
+        "email": "71031886+underclockeddev@users.noreply.github.com",
+        "date": "2026-10-05T17:17:43Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-29T03:06:51Z"
+      },
+      "message": "Keep handling SIGTERM and SIGINT after a refused quit\n\nApplication::quitBySignal() disabled its socket notifier before emitting\nquitSignalReceived() and never enabled it again. When the quit is refused,\nfor example while a reload's unlock dialog is pending and the database\ncannot be locked, every later SIGTERM or SIGINT was ignored for the rest of\nthe process's life, so a session manager or systemd stop could only end in\nSIGKILL.",
+      "tree": {
+        "sha": "1c16031446f31fa10ba65386dbe7262ffb7bd8f2",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/1c16031446f31fa10ba65386dbe7262ffb7bd8f2"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/98c810334da539d3cc4671d8c7db8da5d5321459",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/98c810334da539d3cc4671d8c7db8da5d5321459",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/98c810334da539d3cc4671d8c7db8da5d5321459",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/98c810334da539d3cc4671d8c7db8da5d5321459/comments",
+    "author": {
+      "login": "underclockeddev",
+      "id": 71031886,
+      "node_id": "MDQ6VXNlcjcxMDMxODg2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/71031886?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/underclockeddev",
+      "html_url": "https://github.com/underclockeddev",
+      "followers_url": "https://api.github.com/users/underclockeddev/followers",
+      "following_url": "https://api.github.com/users/underclockeddev/following{/other_user}",
+      "gists_url": "https://api.github.com/users/underclockeddev/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/underclockeddev/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/underclockeddev/subscriptions",
+      "organizations_url": "https://api.github.com/users/underclockeddev/orgs",
+      "repos_url": "https://api.github.com/users/underclockeddev/repos",
+      "events_url": "https://api.github.com/users/underclockeddev/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/underclockeddev/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d274186d505c701b48161c5635e0f0f6cb432d14",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/d274186d505c701b48161c5635e0f0f6cb432d14",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/d274186d505c701b48161c5635e0f0f6cb432d14"
+      }
+    ]
+  },
+  {
+    "sha": "d274186d505c701b48161c5635e0f0f6cb432d14",
+    "node_id": "C_kwDOAySVmtoAKGQyNzQxODZkNTA1YzcwMWI0ODE2MWM1NjM1ZTBmMGY2Y2I0MzJkMTQ",
+    "commit": {
+      "author": {
+        "name": "Arthur Zamarin",
+        "email": "arthurzam@gentoo.org",
+        "date": "2026-10-23T11:09:33Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-29T03:06:20Z"
+      },
+      "message": "Fix Polkit Quick Unlock when built without FdoSecrets\n\nCheckAuthorization passes \"details\" (a{ss}) as a top-level D-Bus\nargument, which requires QMap<QString, QString> to be registered with\nQtDBus. It was only registered by the FdoSecrets code, so when built\nwith KPXC_FEATURE_FDOSECRETS=OFF, Quick Unlock fails with:\n\n    Polkit returned an error: Marshalling failed: Unregistered type\n    QMap<QString,QString> passed in arguments\n\nSigned-off-by: Arthur Zamarin <arthurzam@gentoo.org>",
+      "tree": {
+        "sha": "adc8124510282cb983287f6088a2e7f4736fe6cc",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/adc8124510282cb983287f6088a2e7f4736fe6cc"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/d274186d505c701b48161c5635e0f0f6cb432d14",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/d274186d505c701b48161c5635e0f0f6cb432d14",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/d274186d505c701b48161c5635e0f0f6cb432d14",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/d274186d505c701b48161c5635e0f0f6cb432d14/comments",
+    "author": {
+      "login": "arthurzam",
+      "id": 1664927,
+      "node_id": "MDQ6VXNlcjE2NjQ5Mjc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1664927?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arthurzam",
+      "html_url": "https://github.com/arthurzam",
+      "followers_url": "https://api.github.com/users/arthurzam/followers",
+      "following_url": "https://api.github.com/users/arthurzam/following{/other_user}",
+      "gists_url": "https://api.github.com/users/arthurzam/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/arthurzam/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/arthurzam/subscriptions",
+      "organizations_url": "https://api.github.com/users/arthurzam/orgs",
+      "repos_url": "https://api.github.com/users/arthurzam/repos",
+      "events_url": "https://api.github.com/users/arthurzam/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/arthurzam/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "3b77ca4db73500cbe43503a2d40ea01119880e14",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/3b77ca4db73500cbe43503a2d40ea01119880e14",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/3b77ca4db73500cbe43503a2d40ea01119880e14"
+      }
+    ]
+  },
+  {
+    "sha": "3b77ca4db73500cbe43503a2d40ea01119880e14",
+    "node_id": "C_kwDOAySVmtoAKDNiNzdjYTRkYjczNTAwY2JlNDM1MDNhMmQ0MGVhMDExMTk4ODBlMTQ",
+    "commit": {
+      "author": {
+        "name": "varjolintu",
+        "email": "sami.vanttinen@varjolintu.fi",
+        "date": "2026-11-24T16:58:59Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-29T03:05:52Z"
+      },
+      "message": "Browser: Do not use direct Entry pointers in confirm dialog",
+      "tree": {
+        "sha": "acf05e2d7664a17139e344570e28933232ac413f",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/acf05e2d7664a17139e344570e28933232ac413f"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/3b77ca4db73500cbe43503a2d40ea01119880e14",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/3b77ca4db73500cbe43503a2d40ea01119880e14",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/3b77ca4db73500cbe43503a2d40ea01119880e14",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/3b77ca4db73500cbe43503a2d40ea01119880e14/comments",
+    "author": {
+      "login": "varjolintu",
+      "id": 24570482,
+      "node_id": "MDQ6VXNlcjI0NTcwNDgy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24570482?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/varjolintu",
+      "html_url": "https://github.com/varjolintu",
+      "followers_url": "https://api.github.com/users/varjolintu/followers",
+      "following_url": "https://api.github.com/users/varjolintu/following{/other_user}",
+      "gists_url": "https://api.github.com/users/varjolintu/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/varjolintu/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/varjolintu/subscriptions",
+      "organizations_url": "https://api.github.com/users/varjolintu/orgs",
+      "repos_url": "https://api.github.com/users/varjolintu/repos",
+      "events_url": "https://api.github.com/users/varjolintu/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/varjolintu/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f5346c7691961ced557c475b8eff7373dd88812f",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/f5346c7691961ced557c475b8eff7373dd88812f",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/f5346c7691961ced557c475b8eff7373dd88812f"
+      }
+    ]
+  },
+  {
+    "sha": "f5346c7691961ced557c475b8eff7373dd88812f",
+    "node_id": "C_kwDOAySVmtoAKGY1MzQ2Yzc2OTE5NjFjZWQ1NTdjNDc1YjhlZmY3MzczZGQ4ODgxMmY",
+    "commit": {
+      "author": {
+        "name": "Manuel Alejandro Jiménez Torres",
+        "email": "34614587+majimtor@users.noreply.github.com",
+        "date": "2026-11-25T17:38:36Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-29T03:05:31Z"
+      },
+      "message": "Update Qt 5 references in docs after the Qt 6 migration\n\nINSTALL.md still listed Qt >= 5.12.0 and a Homebrew Qt@5 note, while\nCMakeLists.txt now requires Qt 6.2.4 or newer.\n\nThe user guide linked to the Qt 5 documentation. Point the High DPI\nvariables to the Qt 6 environment variable reference, and the {TIME}\nformat link to QDateTime::toString, which is what Tools.cpp calls and\nwhich also covers the date specifiers used by the default format.",
+      "tree": {
+        "sha": "b107e08a3a307fb562940e7e5ca091513deffd21",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/b107e08a3a307fb562940e7e5ca091513deffd21"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/f5346c7691961ced557c475b8eff7373dd88812f",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/f5346c7691961ced557c475b8eff7373dd88812f",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/f5346c7691961ced557c475b8eff7373dd88812f",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/f5346c7691961ced557c475b8eff7373dd88812f/comments",
+    "author": {
+      "login": "majimtor",
+      "id": 34614587,
+      "node_id": "MDQ6VXNlcjM0NjE0NTg3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/34614587?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/majimtor",
+      "html_url": "https://github.com/majimtor",
+      "followers_url": "https://api.github.com/users/majimtor/followers",
+      "following_url": "https://api.github.com/users/majimtor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/majimtor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/majimtor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/majimtor/subscriptions",
+      "organizations_url": "https://api.github.com/users/majimtor/orgs",
+      "repos_url": "https://api.github.com/users/majimtor/repos",
+      "events_url": "https://api.github.com/users/majimtor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/majimtor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6baa8dc96227cf239357159bb31762bab8864b27",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/6baa8dc96227cf239357159bb31762bab8864b27",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/6baa8dc96227cf239357159bb31762bab8864b27"
+      }
+    ]
+  },
+  {
+    "sha": "6baa8dc96227cf239357159bb31762bab8864b27",
+    "node_id": "C_kwDOAySVmtoAKDZiYWE4ZGM5NjIyN2NmMjM5MzU3MTU5YmIzMTc2MmJhYjg4NjRiMjc",
+    "commit": {
+      "author": {
+        "name": "Manuel Alejandro Jiménez Torres",
+        "email": "34614587+majimtor@users.noreply.github.com",
+        "date": "2026-11-25T17:37:37Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-29T03:05:17Z"
+      },
+      "message": "Fix --best-match and document missing options in CLI man page\n\nThe man page listed the clip option as --best, but the parser only\naccepts --best-match (src/cli/Clip.cpp). It also did not document\ngenerate -c/--custom (src/cli/Generate.cpp) or attachment-import\n-f/--force (src/cli/AttachmentImport.cpp).",
+      "tree": {
+        "sha": "19262800d4b1146fba8fe6b2da505ab9f5a8d1e3",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/19262800d4b1146fba8fe6b2da505ab9f5a8d1e3"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/6baa8dc96227cf239357159bb31762bab8864b27",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/6baa8dc96227cf239357159bb31762bab8864b27",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/6baa8dc96227cf239357159bb31762bab8864b27",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/6baa8dc96227cf239357159bb31762bab8864b27/comments",
+    "author": {
+      "login": "majimtor",
+      "id": 34614587,
+      "node_id": "MDQ6VXNlcjM0NjE0NTg3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/34614587?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/majimtor",
+      "html_url": "https://github.com/majimtor",
+      "followers_url": "https://api.github.com/users/majimtor/followers",
+      "following_url": "https://api.github.com/users/majimtor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/majimtor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/majimtor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/majimtor/subscriptions",
+      "organizations_url": "https://api.github.com/users/majimtor/orgs",
+      "repos_url": "https://api.github.com/users/majimtor/repos",
+      "events_url": "https://api.github.com/users/majimtor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/majimtor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "1725c8215f4a0a0963a64a77bfa651eb6323cd36",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/1725c8215f4a0a0963a64a77bfa651eb6323cd36",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/1725c8215f4a0a0963a64a77bfa651eb6323cd36"
+      }
+    ]
+  },
+  {
+    "sha": "1725c8215f4a0a0963a64a77bfa651eb6323cd36",
+    "node_id": "C_kwDOAySVmtoAKDE3MjVjODIxNWY0YTBhMDk2M2E2NGE3N2JmYTY1MWViNjMyM2NkMzY",
+    "commit": {
+      "author": {
+        "name": "oasaleh",
+        "email": "56449814+oasaleh@users.noreply.github.com",
+        "date": "2026-11-25T16:22:56Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-29T03:05:00Z"
+      },
+      "message": "Fail db-edit when the new database key cannot be transformed\n\nkeepassxc-cli db-edit ignored the result of Database::setKey(). On a\nKDBX 4 database whose key includes a challenge-response component, the\nnew key keeps that component, so db-edit challenged the hardware key\ntwice: once to transform the new key and again when saving. If the\nfirst challenge failed, for example because the key was not touched in\ntime, but the second one succeeded, the database kept its old key. The\ncommand then saved the database with the old credentials and printed\n\"Successfully edited the database.\", although the requested password\nor key file change had not been applied.\n\nReport the failure, with the reason given by the key, and exit without\nsaving instead.\n\nChallenge-response keys can now set their error, so that the mock key\nused by the tests reports why a challenge failed.",
+      "tree": {
+        "sha": "e8214970406bd2ceeb82cab2736499632fc07921",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/e8214970406bd2ceeb82cab2736499632fc07921"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/1725c8215f4a0a0963a64a77bfa651eb6323cd36",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/1725c8215f4a0a0963a64a77bfa651eb6323cd36",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/1725c8215f4a0a0963a64a77bfa651eb6323cd36",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/1725c8215f4a0a0963a64a77bfa651eb6323cd36/comments",
+    "author": {
+      "login": "oasaleh",
+      "id": 56449814,
+      "node_id": "MDQ6VXNlcjU2NDQ5ODE0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/56449814?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/oasaleh",
+      "html_url": "https://github.com/oasaleh",
+      "followers_url": "https://api.github.com/users/oasaleh/followers",
+      "following_url": "https://api.github.com/users/oasaleh/following{/other_user}",
+      "gists_url": "https://api.github.com/users/oasaleh/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/oasaleh/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/oasaleh/subscriptions",
+      "organizations_url": "https://api.github.com/users/oasaleh/orgs",
+      "repos_url": "https://api.github.com/users/oasaleh/repos",
+      "events_url": "https://api.github.com/users/oasaleh/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/oasaleh/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "1eee1e4ea0ba2e7916bc0ed84d58bb821ff53bc2",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/1eee1e4ea0ba2e7916bc0ed84d58bb821ff53bc2",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/1eee1e4ea0ba2e7916bc0ed84d58bb821ff53bc2"
+      }
+    ]
+  },
+  {
+    "sha": "1eee1e4ea0ba2e7916bc0ed84d58bb821ff53bc2",
+    "node_id": "C_kwDOAySVmtoAKDFlZWUxZTRlYTBiYTJlNzkxNmJjMGVkODRkNThiYjgyMWZmNTNiYzI",
+    "commit": {
+      "author": {
+        "name": "Litschi21",
+        "email": "elia.stein2101@gmail.com",
+        "date": "2026-09-28T18:34:29Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-29T03:04:24Z"
+      },
+      "message": "Add warning for leading/trailing spaces in password",
+      "tree": {
+        "sha": "7753f3292976a19edadb92759c84c3833d120dc2",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/7753f3292976a19edadb92759c84c3833d120dc2"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/1eee1e4ea0ba2e7916bc0ed84d58bb821ff53bc2",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/1eee1e4ea0ba2e7916bc0ed84d58bb821ff53bc2",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/1eee1e4ea0ba2e7916bc0ed84d58bb821ff53bc2",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/1eee1e4ea0ba2e7916bc0ed84d58bb821ff53bc2/comments",
+    "author": {
+      "login": "Litschi21",
+      "id": 102875147,
+      "node_id": "U_kgDOBiHACw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/102875147?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Litschi21",
+      "html_url": "https://github.com/Litschi21",
+      "followers_url": "https://api.github.com/users/Litschi21/followers",
+      "following_url": "https://api.github.com/users/Litschi21/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Litschi21/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Litschi21/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Litschi21/subscriptions",
+      "organizations_url": "https://api.github.com/users/Litschi21/orgs",
+      "repos_url": "https://api.github.com/users/Litschi21/repos",
+      "events_url": "https://api.github.com/users/Litschi21/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Litschi21/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "469ab761ee3619c77c1f57bc2591f47350c89083",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/469ab761ee3619c77c1f57bc2591f47350c89083",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/469ab761ee3619c77c1f57bc2591f47350c89083"
+      }
+    ]
+  },
+  {
+    "sha": "469ab761ee3619c77c1f57bc2591f47350c89083",
+    "node_id": "C_kwDOAySVmtoAKDQ2OWFiNzYxZWUzNjE5Yzc3YzFmNTdiYzI1OTFmNDczNTBjODkwODM",
+    "commit": {
+      "author": {
+        "name": "oasaleh",
+        "email": "56449814+oasaleh@users.noreply.github.com",
+        "date": "2026-11-25T17:02:05Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-29T03:02:25Z"
+      },
+      "message": "Reject AES-KDF seeds that are not 32 bytes long\n\nThe seed of AES-KDF is the AES-256 key, but seeds of 8 to 31 bytes were\naccepted from the KDF parameters of a KDBX 4 database. Botan then\nrejected the key and the error was ignored, so the database key was\nderived without any AES rounds, while the database settings still showed\nthe configured number of rounds. Saving the database kept the short\nseed.\n\nRequire seeds of exactly 32 bytes, as the KDBX format specifies, and\nfail the key derivation when the AES transformation fails. Mark\nSymmetricCipher::aesKdf() Q_REQUIRED_RESULT, so that its result can't be\nignored again unnoticed.\n\nKeeShare ignored a failure to set the key of an export. Now that the key\nderivation can fail, for example when memory runs out, a signed export\nthat needs KDBX 4 would then be written with an empty key instead of the\nshare password. Abort the export instead.",
+      "tree": {
+        "sha": "1009d5ed198ec8bb661a5371d391ca875b4bbd0c",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/1009d5ed198ec8bb661a5371d391ca875b4bbd0c"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/469ab761ee3619c77c1f57bc2591f47350c89083",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/469ab761ee3619c77c1f57bc2591f47350c89083",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/469ab761ee3619c77c1f57bc2591f47350c89083",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/469ab761ee3619c77c1f57bc2591f47350c89083/comments",
+    "author": {
+      "login": "oasaleh",
+      "id": 56449814,
+      "node_id": "MDQ6VXNlcjU2NDQ5ODE0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/56449814?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/oasaleh",
+      "html_url": "https://github.com/oasaleh",
+      "followers_url": "https://api.github.com/users/oasaleh/followers",
+      "following_url": "https://api.github.com/users/oasaleh/following{/other_user}",
+      "gists_url": "https://api.github.com/users/oasaleh/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/oasaleh/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/oasaleh/subscriptions",
+      "organizations_url": "https://api.github.com/users/oasaleh/orgs",
+      "repos_url": "https://api.github.com/users/oasaleh/repos",
+      "events_url": "https://api.github.com/users/oasaleh/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/oasaleh/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "68fb7e3360610dc2960768ec0692a2ed2bcd4aab",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/68fb7e3360610dc2960768ec0692a2ed2bcd4aab",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/68fb7e3360610dc2960768ec0692a2ed2bcd4aab"
+      }
+    ]
+  },
+  {
+    "sha": "68fb7e3360610dc2960768ec0692a2ed2bcd4aab",
+    "node_id": "C_kwDOAySVmtoAKDY4ZmI3ZTMzNjA2MTBkYzI5NjA3NjhlYzA2OTJhMmVkMmJjZDRhYWI",
+    "commit": {
+      "author": {
+        "name": "alcroito",
+        "email": "alcroito.code@pm.me",
+        "date": "2026-11-27T18:44:48Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-29T03:02:05Z"
+      },
+      "message": "macOS: Return focus to the requesting app after Touch ID unlock\n\nAfter a browser request unlocked the database with Touch ID, focus stayed\non KeePassXC instead of returning to the app that made the request.\n\nThe last active application is tracked from\nNSWorkspaceDidDeactivateApplicationNotification. The Touch ID prompt is\nshown by the coreautha agent, so when it closed it replaced the\nrequesting app, and raiseLastActiveWindow() then activated coreautha,\nwhich has no window.\n\nOnly track regular applications, which skips background agents like\ncoreautha and UserNotificationCenter.\n\nFixes: #14168",
+      "tree": {
+        "sha": "634650a0aeaae980f86b0dedbff78bd63c89b474",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/634650a0aeaae980f86b0dedbff78bd63c89b474"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/68fb7e3360610dc2960768ec0692a2ed2bcd4aab",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/68fb7e3360610dc2960768ec0692a2ed2bcd4aab",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/68fb7e3360610dc2960768ec0692a2ed2bcd4aab",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/68fb7e3360610dc2960768ec0692a2ed2bcd4aab/comments",
+    "author": {
+      "login": "alcroito",
+      "id": 252084,
+      "node_id": "MDQ6VXNlcjI1MjA4NA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/252084?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alcroito",
+      "html_url": "https://github.com/alcroito",
+      "followers_url": "https://api.github.com/users/alcroito/followers",
+      "following_url": "https://api.github.com/users/alcroito/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alcroito/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alcroito/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alcroito/subscriptions",
+      "organizations_url": "https://api.github.com/users/alcroito/orgs",
+      "repos_url": "https://api.github.com/users/alcroito/repos",
+      "events_url": "https://api.github.com/users/alcroito/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alcroito/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "cd42236540c1cfca332c0f051d981acfdacf7b4e",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/cd42236540c1cfca332c0f051d981acfdacf7b4e",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/cd42236540c1cfca332c0f051d981acfdacf7b4e"
+      }
+    ]
+  },
+  {
+    "sha": "cd42236540c1cfca332c0f051d981acfdacf7b4e",
+    "node_id": "C_kwDOAySVmtoAKGNkNDIyMzY1NDBjMWNmY2EzMzJjMGYwNTFkOTgxYWNmZGFjZjdiNGU",
+    "commit": {
+      "author": {
+        "name": "Jessy2027",
+        "email": "89694096+jessy2027@users.noreply.github.com",
+        "date": "2026-11-17T09:17:16Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-17T13:46:04Z"
+      },
+      "message": "Fix UI freeze when downloading favicons with slow DNS\n\nIconDownloader::setUrl resolved the entry's host name with the blocking QHostInfo::fromName on the GUI thread, only to find out whether the host is an IP address. When the DNS servers are slow or unreachable, the whole window stopped responding until the lookup timed out.\n\nCheck the host with UrlTools::isIpAddress instead, which parses the literal address without any network access. Also add IPv6 literal cases to the icon downloader tests.\n\nFixes #13989",
+      "tree": {
+        "sha": "a3b8fe8bc311554b3fe8d943d7c2b875e2b28047",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/a3b8fe8bc311554b3fe8d943d7c2b875e2b28047"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/cd42236540c1cfca332c0f051d981acfdacf7b4e",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/cd42236540c1cfca332c0f051d981acfdacf7b4e",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/cd42236540c1cfca332c0f051d981acfdacf7b4e",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/cd42236540c1cfca332c0f051d981acfdacf7b4e/comments",
+    "author": {
+      "login": "jessy2027",
+      "id": 89694096,
+      "node_id": "MDQ6VXNlcjg5Njk0MDk2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/89694096?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jessy2027",
+      "html_url": "https://github.com/jessy2027",
+      "followers_url": "https://api.github.com/users/jessy2027/followers",
+      "following_url": "https://api.github.com/users/jessy2027/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jessy2027/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jessy2027/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jessy2027/subscriptions",
+      "organizations_url": "https://api.github.com/users/jessy2027/orgs",
+      "repos_url": "https://api.github.com/users/jessy2027/repos",
+      "events_url": "https://api.github.com/users/jessy2027/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jessy2027/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "387fc781a2002ccba1fed6be69ba4315d1d1e793",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/387fc781a2002ccba1fed6be69ba4315d1d1e793",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/387fc781a2002ccba1fed6be69ba4315d1d1e793"
+      }
+    ]
+  },
+  {
+    "sha": "387fc781a2002ccba1fed6be69ba4315d1d1e793",
+    "node_id": "C_kwDOAySVmtoAKDM4N2ZjNzgxYTIwMDJjY2JhMWZlZDZiZTY5YmE0MzE1ZDFkMWU3OTM",
+    "commit": {
+      "author": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-10-22T13:58:45Z"
+      },
+      "committer": {
+        "name": "Janek Bevendorff",
+        "email": "janek@jbev.net",
+        "date": "2026-11-15T11:21:14Z"
+      },
+      "message": "Fix horizontal progress bars after Qt6 migration\n\n* Fixes #13825",
+      "tree": {
+        "sha": "cf0e727e7b820ba9feaac50983929cfd994dc7b0",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/cf0e727e7b820ba9feaac50983929cfd994dc7b0"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/387fc781a2002ccba1fed6be69ba4315d1d1e793",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/387fc781a2002ccba1fed6be69ba4315d1d1e793",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/387fc781a2002ccba1fed6be69ba4315d1d1e793",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/387fc781a2002ccba1fed6be69ba4315d1d1e793/comments",
+    "author": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "phoerious",
+      "id": 911270,
+      "node_id": "MDQ6VXNlcjkxMTI3MA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/911270?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/phoerious",
+      "html_url": "https://github.com/phoerious",
+      "followers_url": "https://api.github.com/users/phoerious/followers",
+      "following_url": "https://api.github.com/users/phoerious/following{/other_user}",
+      "gists_url": "https://api.github.com/users/phoerious/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/phoerious/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/phoerious/subscriptions",
+      "organizations_url": "https://api.github.com/users/phoerious/orgs",
+      "repos_url": "https://api.github.com/users/phoerious/repos",
+      "events_url": "https://api.github.com/users/phoerious/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/phoerious/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d4c3eb359a8808d1dde06dfaa4b9dd2208d6ef48",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/d4c3eb359a8808d1dde06dfaa4b9dd2208d6ef48",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/d4c3eb359a8808d1dde06dfaa4b9dd2208d6ef48"
+      }
+    ]
+  },
+  {
+    "sha": "d4c3eb359a8808d1dde06dfaa4b9dd2208d6ef48",
+    "node_id": "C_kwDOAySVmtoAKGQ0YzNlYjM1OWE4ODA4ZDFkZGUwNmRmYWE0YjlkZDIyMDhkNmVmNDg",
+    "commit": {
+      "author": {
+        "name": "Janek Bevendorff",
+        "email": "janek@keepassxc.org",
+        "date": "2026-11-12T21:59:29Z"
+      },
+      "committer": {
+        "name": "Janek Bevendorff",
+        "email": "janek@jbev.net",
+        "date": "2026-11-13T19:33:01Z"
+      },
+      "message": "Add workflow to automatically label pending backports",
+      "tree": {
+        "sha": "30e5b981c03a8b8893f6a02821255b4eff7b2f80",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/30e5b981c03a8b8893f6a02821255b4eff7b2f80"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/d4c3eb359a8808d1dde06dfaa4b9dd2208d6ef48",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/d4c3eb359a8808d1dde06dfaa4b9dd2208d6ef48",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/d4c3eb359a8808d1dde06dfaa4b9dd2208d6ef48",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/d4c3eb359a8808d1dde06dfaa4b9dd2208d6ef48/comments",
+    "author": {
+      "login": "phoerious",
+      "id": 911270,
+      "node_id": "MDQ6VXNlcjkxMTI3MA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/911270?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/phoerious",
+      "html_url": "https://github.com/phoerious",
+      "followers_url": "https://api.github.com/users/phoerious/followers",
+      "following_url": "https://api.github.com/users/phoerious/following{/other_user}",
+      "gists_url": "https://api.github.com/users/phoerious/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/phoerious/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/phoerious/subscriptions",
+      "organizations_url": "https://api.github.com/users/phoerious/orgs",
+      "repos_url": "https://api.github.com/users/phoerious/repos",
+      "events_url": "https://api.github.com/users/phoerious/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/phoerious/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "phoerious",
+      "id": 911270,
+      "node_id": "MDQ6VXNlcjkxMTI3MA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/911270?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/phoerious",
+      "html_url": "https://github.com/phoerious",
+      "followers_url": "https://api.github.com/users/phoerious/followers",
+      "following_url": "https://api.github.com/users/phoerious/following{/other_user}",
+      "gists_url": "https://api.github.com/users/phoerious/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/phoerious/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/phoerious/subscriptions",
+      "organizations_url": "https://api.github.com/users/phoerious/orgs",
+      "repos_url": "https://api.github.com/users/phoerious/repos",
+      "events_url": "https://api.github.com/users/phoerious/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/phoerious/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6f97143a0b7df8719407735f7125ed13fd9d4471",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/6f97143a0b7df8719407735f7125ed13fd9d4471",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/6f97143a0b7df8719407735f7125ed13fd9d4471"
+      }
+    ]
+  },
+  {
+    "sha": "6f97143a0b7df8719407735f7125ed13fd9d4471",
+    "node_id": "C_kwDOAySVmtoAKDZmOTcxNDNhMGI3ZGY4NzE5NDA3NzM1ZjcxMjVlZDEzZmQ5ZDQ0NzE",
+    "commit": {
+      "author": {
+        "name": "varjolintu",
+        "email": "sami.vanttinen@varjolintu.fi",
+        "date": "2026-11-13T17:10:51Z"
+      },
+      "committer": {
+        "name": "Janek Bevendorff",
+        "email": "janek@jbev.net",
+        "date": "2026-11-13T18:52:22Z"
+      },
+      "message": "Browser: Add port to title if found when creating new credentials",
+      "tree": {
+        "sha": "7ffb2062f5d98774d4c3f429ad4c1dc84df1d28d",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/7ffb2062f5d98774d4c3f429ad4c1dc84df1d28d"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/6f97143a0b7df8719407735f7125ed13fd9d4471",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/6f97143a0b7df8719407735f7125ed13fd9d4471",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/6f97143a0b7df8719407735f7125ed13fd9d4471",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/6f97143a0b7df8719407735f7125ed13fd9d4471/comments",
+    "author": {
+      "login": "varjolintu",
+      "id": 24570482,
+      "node_id": "MDQ6VXNlcjI0NTcwNDgy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24570482?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/varjolintu",
+      "html_url": "https://github.com/varjolintu",
+      "followers_url": "https://api.github.com/users/varjolintu/followers",
+      "following_url": "https://api.github.com/users/varjolintu/following{/other_user}",
+      "gists_url": "https://api.github.com/users/varjolintu/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/varjolintu/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/varjolintu/subscriptions",
+      "organizations_url": "https://api.github.com/users/varjolintu/orgs",
+      "repos_url": "https://api.github.com/users/varjolintu/repos",
+      "events_url": "https://api.github.com/users/varjolintu/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/varjolintu/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "phoerious",
+      "id": 911270,
+      "node_id": "MDQ6VXNlcjkxMTI3MA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/911270?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/phoerious",
+      "html_url": "https://github.com/phoerious",
+      "followers_url": "https://api.github.com/users/phoerious/followers",
+      "following_url": "https://api.github.com/users/phoerious/following{/other_user}",
+      "gists_url": "https://api.github.com/users/phoerious/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/phoerious/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/phoerious/subscriptions",
+      "organizations_url": "https://api.github.com/users/phoerious/orgs",
+      "repos_url": "https://api.github.com/users/phoerious/repos",
+      "events_url": "https://api.github.com/users/phoerious/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/phoerious/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f33f01bf3a0df3ab71878ba006c750950672c087",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/f33f01bf3a0df3ab71878ba006c750950672c087",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/f33f01bf3a0df3ab71878ba006c750950672c087"
+      }
+    ]
+  },
+  {
+    "sha": "f33f01bf3a0df3ab71878ba006c750950672c087",
+    "node_id": "C_kwDOAySVmtoAKGYzM2YwMWJmM2EwZGYzYWI3MTg3OGJhMDA2Yzc1MDk1MDY3MmMwODc",
+    "commit": {
+      "author": {
+        "name": "Sami Vänttinen",
+        "email": "sami.vanttinen@varjolintu.fi",
+        "date": "2026-11-13T13:53:01Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-13T13:53:01Z"
+      },
+      "message": "Browser: Fix domain matching with subdomains and wildcards (#14045)\n\n\n---------\n\nCo-authored-by: Janek Bevendorff <janek@keepassxc.org>",
+      "tree": {
+        "sha": "a9d57a6db72bd61cdb4d60e241d308a65e61a8c0",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/a9d57a6db72bd61cdb4d60e241d308a65e61a8c0"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/f33f01bf3a0df3ab71878ba006c750950672c087",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9xY9CRC1aQ7uu5UhlAAABfEQAB7nTocTVLwSLBbGVGeEtkf7\n8BRrpraeHjtKDGkRl5u4cooczlhmHo4kIdeeqg3mjXi5yeUWjKhi2/2dy/NEk8r9\ngzLHmjV5q5UNdXmv5PLLKMkKQLsULpRDn690/4X6O5KzV5hGHwl/HienzwlmjbTf\nT4zNuRyaXSUGa8VAgBitGWbd9ChtNeNv07Rxg8INHssH3gpTjgZBNPwYoz7Os3k0\nGRsJHCIapq84FffuzYAflqFWEFvfkntkcH3fov7thK4I7k4Q4PXgtld/qDWizNo8\nfnsFoPYcOJ/9EuLFzza012gf+W6byykZSMyUiZ6pftdNUIlCnMy5UB/7EnmXtTyl\nrWghJo1/BITdgSFM5A8AU9st25TRp7xMG+y5c7nvHh2nkCGRNxR+cjZQ5VUUesEc\nEo0Mnn32d/sp2VXD4cq0dZGQn1DRFGLXDodBJYAVNiQZ7TCN66K5vvDkRtAGmEq+\nb7B4oDOehmZWQJLV8trLWiFOhu22awaWoc0+q01WZBSBUvMgNWtfKOqmznfZj17k\nzWedyptYbspJWZDHgTzh5G9GfGc8l6oTskACR27obnPkiXatVP9k+Qa8JXTROMnc\neNlSvEhDctu5djFj3oEbLAwivKUzhtUiS8WnKFmDLzx+fmXzUKjKRAiSSWL2/JqM\n9JB999GvPLD84tpzQIaW\n=yg6B\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a9d57a6db72bd61cdb4d60e241d308a65e61a8c0\nparent 300f0801a833285f4bb0a77c125ba2201c4d7687\nauthor Sami Vänttinen <sami.vanttinen@varjolintu.fi> 1794577981 +0200\ncommitter GitHub <noreply@github.com> 1794577981 +0100\n\nBrowser: Fix domain matching with subdomains and wildcards (#14045)\n\n\n---------\n\nCo-authored-by: Janek Bevendorff <janek@keepassxc.org>",
+        "verified_at": "2026-11-13T13:53:02Z"
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/f33f01bf3a0df3ab71878ba006c750950672c087",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/f33f01bf3a0df3ab71878ba006c750950672c087",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/f33f01bf3a0df3ab71878ba006c750950672c087/comments",
+    "author": {
+      "login": "varjolintu",
+      "id": 24570482,
+      "node_id": "MDQ6VXNlcjI0NTcwNDgy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24570482?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/varjolintu",
+      "html_url": "https://github.com/varjolintu",
+      "followers_url": "https://api.github.com/users/varjolintu/followers",
+      "following_url": "https://api.github.com/users/varjolintu/following{/other_user}",
+      "gists_url": "https://api.github.com/users/varjolintu/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/varjolintu/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/varjolintu/subscriptions",
+      "organizations_url": "https://api.github.com/users/varjolintu/orgs",
+      "repos_url": "https://api.github.com/users/varjolintu/repos",
+      "events_url": "https://api.github.com/users/varjolintu/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/varjolintu/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "300f0801a833285f4bb0a77c125ba2201c4d7687",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/300f0801a833285f4bb0a77c125ba2201c4d7687",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/300f0801a833285f4bb0a77c125ba2201c4d7687"
+      }
+    ]
+  },
+  {
+    "sha": "300f0801a833285f4bb0a77c125ba2201c4d7687",
+    "node_id": "C_kwDOAySVmtoAKDMwMGYwODAxYTgzMzI4NWY0YmIwYTc3YzEyNWJhMjIwMWM0ZDc2ODc",
+    "commit": {
+      "author": {
+        "name": "Sami Vänttinen",
+        "email": "sami.vanttinen@varjolintu.fi",
+        "date": "2026-11-12T22:51:58Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-12T22:51:58Z"
+      },
+      "message": "Passkeys: Fix use-after-free with passkey register/auth dialogs (#14011)\n\n* Passkeys: Fix use-after-free with passkey register/auth dialogs\n* Add one GUI test for testing the dialog rejection",
+      "tree": {
+        "sha": "f32a04dff21cc751442b6df1f5465830afdabefc",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/f32a04dff21cc751442b6df1f5465830afdabefc"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/300f0801a833285f4bb0a77c125ba2201c4d7687",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9kMPCRC1aQ7uu5UhlAAAbRUQAGBQahLOESLumfowic/Gjvdf\nqNj1yEFWzXAFpL7YV6BuM5xBJ7aePjXFnOfY6HK2s5/ybpVSLgsON3PO/6r4KBJy\n/0hhmSUu0FQiECt31+47VYqkNO/8+jJZZzH35uuB4U9ljdsUiProloMTm9m55bkC\nNhRDKdyy118QaPVYGEv+N8R5Tm6Vj162qLxVcjifBJ2d0BYFj+anITL9KCXSpuLp\nN8yr82McdFmbusBwfRpW8emftS7EmoK8QVjWwf4mJXSwsui2akPGp05UckRYcuht\ntpq6IWxxljWBbxc12YHY8PoQ8On5bfg5r7OgN0/RmF2IbU5vkPIvik2ilffzB7O4\nxM3SvJLz0EXI2o2O+ISZdnAklrl6qGs/RItPzsjJlN9u6aYf9ERXl9XfU/RtyLxI\nAGjaVFvHUEs+/MXYJF/8KIHA0oUnIgBX8MlI7tzjQjj7InzZ/SRDFt8utE9HS+mZ\nX/dGtbqG/jE+7Co2kEHpPiQA30jVk993QrlMJwCIs2OgXzKc+pCZkSG+7jTt6gv7\nPm54CWLNwyHWE6t2DUtEMgcJ8JI6M7l+RGGS5tyZ1qxt9B2viE+MKm+MphMVyfPU\nfKqh/2PRajmba/oj+YS09oDcBs3foAX4rUyroC8W4btTu3kL3fDQ++Z8prluItBl\nLdlpkWU9tMCSoXdamow3\n=QaXM\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree f32a04dff21cc751442b6df1f5465830afdabefc\nparent b1715d81c1d5475016e346d66cd105b1c35b3cc5\nauthor Sami Vänttinen <sami.vanttinen@varjolintu.fi> 1794523918 +0200\ncommitter GitHub <noreply@github.com> 1794523918 +0100\n\nPasskeys: Fix use-after-free with passkey register/auth dialogs (#14011)\n\n* Passkeys: Fix use-after-free with passkey register/auth dialogs\n* Add one GUI test for testing the dialog rejection",
+        "verified_at": "2026-11-12T22:51:59Z"
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/300f0801a833285f4bb0a77c125ba2201c4d7687",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/300f0801a833285f4bb0a77c125ba2201c4d7687",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/300f0801a833285f4bb0a77c125ba2201c4d7687/comments",
+    "author": {
+      "login": "varjolintu",
+      "id": 24570482,
+      "node_id": "MDQ6VXNlcjI0NTcwNDgy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24570482?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/varjolintu",
+      "html_url": "https://github.com/varjolintu",
+      "followers_url": "https://api.github.com/users/varjolintu/followers",
+      "following_url": "https://api.github.com/users/varjolintu/following{/other_user}",
+      "gists_url": "https://api.github.com/users/varjolintu/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/varjolintu/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/varjolintu/subscriptions",
+      "organizations_url": "https://api.github.com/users/varjolintu/orgs",
+      "repos_url": "https://api.github.com/users/varjolintu/repos",
+      "events_url": "https://api.github.com/users/varjolintu/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/varjolintu/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b1715d81c1d5475016e346d66cd105b1c35b3cc5",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/b1715d81c1d5475016e346d66cd105b1c35b3cc5",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/b1715d81c1d5475016e346d66cd105b1c35b3cc5"
+      }
+    ]
+  },
+  {
+    "sha": "b1715d81c1d5475016e346d66cd105b1c35b3cc5",
+    "node_id": "C_kwDOAySVmtoAKGIxNzE1ZDgxYzFkNTQ3NTAxNmUzNDZkNjZjZDEwNWIxYzM1YjNjYzU",
+    "commit": {
+      "author": {
+        "name": "tikisan_",
+        "email": "116547929+tikipiya@users.noreply.github.com",
+        "date": "2026-11-12T22:12:52Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-12T22:12:52Z"
+      },
+      "message": "Fix KDBX minor version mismatch warning after reading header\n\n- Keep the KDBX version from the file header when setKdf() runs during open.\n- Add testMinorVersionMismatchAfterSetKdf to prevent regressions.",
+      "tree": {
+        "sha": "d948133778b12dce9f796cb05c56120feeff9839",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/d948133778b12dce9f796cb05c56120feeff9839"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/b1715d81c1d5475016e346d66cd105b1c35b3cc5",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9jnkCRC1aQ7uu5UhlAAAnpQQAFVMksr+LZeugJSZ1W6NUL+m\nhriKiYEQqzsiFIK/O4SBg0L/mr8LgLT2NB3pY4oI5BFw87gui9nQZFKOnmLZCjoA\n73wOQhXcXycE7aTN8F3ilY6WIcHEZGKnhhStgtSHoUCzl9lJEzY1A04RJ6YePW6K\n6EmjQQUmPEJ2MfEX9LWUEJzGk99GFhJVtl7FKubfTGb6WK5BAqpmyYVZIw4+XYM4\nSQiXsVx5NMYtOwcYGTVeLe/+TYgIHmO2cJ2SFXit5J+7E9EVlhvlw/DivZT3TPcf\npASWCTFmrf0zQc3J8ZKX+pxo73FxzEUjf4BhuUg6DdUk+ei707HfyK1Cwp7D/KVu\nGJyAytBfq1xpxOv01aRSfV9fY4t/AmJtwkSX0VSkBkI70LaSuSMqb+tBWxzOHSZP\nPOqm91auoxp0mh0qG+PWqCU5YSFMATmVbUUci/UY7VKYyJwzfMzTi1hWA2Uv2G8W\nkxw5veUVgQQLhIkUltwrsHsScyYxA/oYTKZRReBFW/bHaFvY+8hUDKT79Iz1fn25\nwUomOvHB9dJKWqBm9rSuzNtyzIIkmVzAlGPs0lUfIazGyyUwVIFq/wKfl/n1SOiQ\n/uxEnd4eRFenCq4Pn27r5i4Sr+qmosiUOUgXxWd2R+o+zf468Dfruk13taUNgO9D\n/zTcJPuIMTf/85oqFItu\n=Teyb\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree d948133778b12dce9f796cb05c56120feeff9839\nparent 6bcb901aefdd6c7a525466d7dfe099c5ebc13c0e\nauthor tikisan_ <116547929+tikipiya@users.noreply.github.com> 1794521572 +0900\ncommitter GitHub <noreply@github.com> 1794521572 +0100\n\nFix KDBX minor version mismatch warning after reading header\n\n- Keep the KDBX version from the file header when setKdf() runs during open.\n- Add testMinorVersionMismatchAfterSetKdf to prevent regressions.",
+        "verified_at": "2026-11-12T22:12:53Z"
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/b1715d81c1d5475016e346d66cd105b1c35b3cc5",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/b1715d81c1d5475016e346d66cd105b1c35b3cc5",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/b1715d81c1d5475016e346d66cd105b1c35b3cc5/comments",
+    "author": {
+      "login": "tikipiya",
+      "id": 116547929,
+      "node_id": "U_kgDOBvJhWQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/116547929?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/tikipiya",
+      "html_url": "https://github.com/tikipiya",
+      "followers_url": "https://api.github.com/users/tikipiya/followers",
+      "following_url": "https://api.github.com/users/tikipiya/following{/other_user}",
+      "gists_url": "https://api.github.com/users/tikipiya/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/tikipiya/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/tikipiya/subscriptions",
+      "organizations_url": "https://api.github.com/users/tikipiya/orgs",
+      "repos_url": "https://api.github.com/users/tikipiya/repos",
+      "events_url": "https://api.github.com/users/tikipiya/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/tikipiya/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6bcb901aefdd6c7a525466d7dfe099c5ebc13c0e",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/6bcb901aefdd6c7a525466d7dfe099c5ebc13c0e",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/6bcb901aefdd6c7a525466d7dfe099c5ebc13c0e"
+      }
+    ]
+  },
+  {
+    "sha": "6bcb901aefdd6c7a525466d7dfe099c5ebc13c0e",
+    "node_id": "C_kwDOAySVmtoAKDZiY2I5MDFhZWZkZDZjN2E1MjU0NjZkN2RmZTA5OWM1ZWJjMTNjMGU",
+    "commit": {
+      "author": {
+        "name": "Janek Bevendorff",
+        "email": "janek@keepassxc.org",
+        "date": "2026-11-04T11:04:39Z"
+      },
+      "committer": {
+        "name": "Janek Bevendorff",
+        "email": "janek@jbev.net",
+        "date": "2026-11-05T07:15:26Z"
+      },
+      "message": "Fix out-of-bounds write due to integer wrap in KeeShare import\n\nThanks @tntrock for reporting",
+      "tree": {
+        "sha": "40972d29045fefabd8cfc5973fbfc632ca4fa54c",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/40972d29045fefabd8cfc5973fbfc632ca4fa54c"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/6bcb901aefdd6c7a525466d7dfe099c5ebc13c0e",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/6bcb901aefdd6c7a525466d7dfe099c5ebc13c0e",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/6bcb901aefdd6c7a525466d7dfe099c5ebc13c0e",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/6bcb901aefdd6c7a525466d7dfe099c5ebc13c0e/comments",
+    "author": {
+      "login": "phoerious",
+      "id": 911270,
+      "node_id": "MDQ6VXNlcjkxMTI3MA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/911270?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/phoerious",
+      "html_url": "https://github.com/phoerious",
+      "followers_url": "https://api.github.com/users/phoerious/followers",
+      "following_url": "https://api.github.com/users/phoerious/following{/other_user}",
+      "gists_url": "https://api.github.com/users/phoerious/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/phoerious/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/phoerious/subscriptions",
+      "organizations_url": "https://api.github.com/users/phoerious/orgs",
+      "repos_url": "https://api.github.com/users/phoerious/repos",
+      "events_url": "https://api.github.com/users/phoerious/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/phoerious/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "phoerious",
+      "id": 911270,
+      "node_id": "MDQ6VXNlcjkxMTI3MA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/911270?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/phoerious",
+      "html_url": "https://github.com/phoerious",
+      "followers_url": "https://api.github.com/users/phoerious/followers",
+      "following_url": "https://api.github.com/users/phoerious/following{/other_user}",
+      "gists_url": "https://api.github.com/users/phoerious/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/phoerious/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/phoerious/subscriptions",
+      "organizations_url": "https://api.github.com/users/phoerious/orgs",
+      "repos_url": "https://api.github.com/users/phoerious/repos",
+      "events_url": "https://api.github.com/users/phoerious/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/phoerious/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a276a44b9a8eb9c7cf12ccb86c45de76c8247d95",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/a276a44b9a8eb9c7cf12ccb86c45de76c8247d95",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/a276a44b9a8eb9c7cf12ccb86c45de76c8247d95"
+      }
+    ]
+  },
+  {
+    "sha": "a276a44b9a8eb9c7cf12ccb86c45de76c8247d95",
+    "node_id": "C_kwDOAySVmtoAKGEyNzZhNDRiOWE4ZWI5YzdjZjEyY2NiODZjNDVkZTc2YzgyNDdkOTU",
+    "commit": {
+      "author": {
+        "name": "Janek Bevendorff",
+        "email": "janek@keepassxc.org",
+        "date": "2026-11-04T10:33:54Z"
+      },
+      "committer": {
+        "name": "Janek Bevendorff",
+        "email": "janek@jbev.net",
+        "date": "2026-11-05T07:15:26Z"
+      },
+      "message": "Bound allocation size in OpData01 reader\n\nThanks @smaeljaish771 for reporting",
+      "tree": {
+        "sha": "46e4cec6e262b6de07f1ebeea84d2a7992044443",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/46e4cec6e262b6de07f1ebeea84d2a7992044443"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/a276a44b9a8eb9c7cf12ccb86c45de76c8247d95",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/a276a44b9a8eb9c7cf12ccb86c45de76c8247d95",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/a276a44b9a8eb9c7cf12ccb86c45de76c8247d95",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/a276a44b9a8eb9c7cf12ccb86c45de76c8247d95/comments",
+    "author": {
+      "login": "phoerious",
+      "id": 911270,
+      "node_id": "MDQ6VXNlcjkxMTI3MA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/911270?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/phoerious",
+      "html_url": "https://github.com/phoerious",
+      "followers_url": "https://api.github.com/users/phoerious/followers",
+      "following_url": "https://api.github.com/users/phoerious/following{/other_user}",
+      "gists_url": "https://api.github.com/users/phoerious/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/phoerious/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/phoerious/subscriptions",
+      "organizations_url": "https://api.github.com/users/phoerious/orgs",
+      "repos_url": "https://api.github.com/users/phoerious/repos",
+      "events_url": "https://api.github.com/users/phoerious/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/phoerious/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "phoerious",
+      "id": 911270,
+      "node_id": "MDQ6VXNlcjkxMTI3MA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/911270?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/phoerious",
+      "html_url": "https://github.com/phoerious",
+      "followers_url": "https://api.github.com/users/phoerious/followers",
+      "following_url": "https://api.github.com/users/phoerious/following{/other_user}",
+      "gists_url": "https://api.github.com/users/phoerious/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/phoerious/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/phoerious/subscriptions",
+      "organizations_url": "https://api.github.com/users/phoerious/orgs",
+      "repos_url": "https://api.github.com/users/phoerious/repos",
+      "events_url": "https://api.github.com/users/phoerious/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/phoerious/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2082084690d18d5e80a37d3b0d90265175783e49",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/2082084690d18d5e80a37d3b0d90265175783e49",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/2082084690d18d5e80a37d3b0d90265175783e49"
+      }
+    ]
+  },
+  {
+    "sha": "2082084690d18d5e80a37d3b0d90265175783e49",
+    "node_id": "C_kwDOAySVmtoAKDIwODIwODQ2OTBkMThkNWU4MGEzN2QzYjBkOTAyNjUxNzU3ODNlNDk",
+    "commit": {
+      "author": {
+        "name": "Janek Bevendorff",
+        "email": "janek@keepassxc.org",
+        "date": "2026-11-04T09:03:35Z"
+      },
+      "committer": {
+        "name": "Janek Bevendorff",
+        "email": "janek@jbev.net",
+        "date": "2026-11-05T07:15:26Z"
+      },
+      "message": "Store only one UUID per entry in KDB reader.\n\nFixes use-after-free for crafted KeePass1 files with duplicate UUID fields.\n\nFixes GHSA-3524-mf44-vjr9 (thanks @tntrock)",
+      "tree": {
+        "sha": "20f9d96f35f1ca7884434cb9ca6ff1d62fb039e0",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/20f9d96f35f1ca7884434cb9ca6ff1d62fb039e0"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/2082084690d18d5e80a37d3b0d90265175783e49",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/2082084690d18d5e80a37d3b0d90265175783e49",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/2082084690d18d5e80a37d3b0d90265175783e49",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/2082084690d18d5e80a37d3b0d90265175783e49/comments",
+    "author": {
+      "login": "phoerious",
+      "id": 911270,
+      "node_id": "MDQ6VXNlcjkxMTI3MA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/911270?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/phoerious",
+      "html_url": "https://github.com/phoerious",
+      "followers_url": "https://api.github.com/users/phoerious/followers",
+      "following_url": "https://api.github.com/users/phoerious/following{/other_user}",
+      "gists_url": "https://api.github.com/users/phoerious/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/phoerious/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/phoerious/subscriptions",
+      "organizations_url": "https://api.github.com/users/phoerious/orgs",
+      "repos_url": "https://api.github.com/users/phoerious/repos",
+      "events_url": "https://api.github.com/users/phoerious/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/phoerious/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "phoerious",
+      "id": 911270,
+      "node_id": "MDQ6VXNlcjkxMTI3MA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/911270?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/phoerious",
+      "html_url": "https://github.com/phoerious",
+      "followers_url": "https://api.github.com/users/phoerious/followers",
+      "following_url": "https://api.github.com/users/phoerious/following{/other_user}",
+      "gists_url": "https://api.github.com/users/phoerious/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/phoerious/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/phoerious/subscriptions",
+      "organizations_url": "https://api.github.com/users/phoerious/orgs",
+      "repos_url": "https://api.github.com/users/phoerious/repos",
+      "events_url": "https://api.github.com/users/phoerious/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/phoerious/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b111337c25d1ceae829ddfb6c618305f05137ede",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/b111337c25d1ceae829ddfb6c618305f05137ede",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/b111337c25d1ceae829ddfb6c618305f05137ede"
+      }
+    ]
+  },
+  {
+    "sha": "b111337c25d1ceae829ddfb6c618305f05137ede",
+    "node_id": "C_kwDOAySVmtoAKGIxMTEzMzdjMjVkMWNlYWU4MjlkZGZiNmM2MTgzMDVmMDUxMzdlZGU",
+    "commit": {
+      "author": {
+        "name": "Reilly Brogan",
+        "email": "reilly@reillybrogan.com",
+        "date": "2026-11-04T18:25:12Z"
+      },
+      "committer": {
+        "name": "Jonathan White",
+        "email": "support@dmapps.us",
+        "date": "2026-11-04T23:03:57Z"
+      },
+      "message": "Tests: Verify passkey signatures instead of comparing exact bytes\n\nBotan 3.14 randomizes ECDSA signatures by default, even when RFC 6979\nis available, so the exact signature bytes are no longer reproducible\nand the EC passkey tests fail. Verify the signatures produced by\nbuildSignature() against the public key embedded in the signing key's\nPEM instead, which validates both deterministic and randomized\nsignatures.",
+      "tree": {
+        "sha": "0d6f245c880584f7a9e12e0902e10df218718aa3",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/0d6f245c880584f7a9e12e0902e10df218718aa3"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/b111337c25d1ceae829ddfb6c618305f05137ede",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/b111337c25d1ceae829ddfb6c618305f05137ede",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/b111337c25d1ceae829ddfb6c618305f05137ede",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/b111337c25d1ceae829ddfb6c618305f05137ede/comments",
+    "author": {
+      "login": "ReillyBrogan",
+      "id": 4309817,
+      "node_id": "MDQ6VXNlcjQzMDk4MTc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4309817?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ReillyBrogan",
+      "html_url": "https://github.com/ReillyBrogan",
+      "followers_url": "https://api.github.com/users/ReillyBrogan/followers",
+      "following_url": "https://api.github.com/users/ReillyBrogan/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ReillyBrogan/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ReillyBrogan/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ReillyBrogan/subscriptions",
+      "organizations_url": "https://api.github.com/users/ReillyBrogan/orgs",
+      "repos_url": "https://api.github.com/users/ReillyBrogan/repos",
+      "events_url": "https://api.github.com/users/ReillyBrogan/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ReillyBrogan/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "droidmonkey",
+      "id": 2809491,
+      "node_id": "MDQ6VXNlcjI4MDk0OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2809491?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/droidmonkey",
+      "html_url": "https://github.com/droidmonkey",
+      "followers_url": "https://api.github.com/users/droidmonkey/followers",
+      "following_url": "https://api.github.com/users/droidmonkey/following{/other_user}",
+      "gists_url": "https://api.github.com/users/droidmonkey/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/droidmonkey/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/droidmonkey/subscriptions",
+      "organizations_url": "https://api.github.com/users/droidmonkey/orgs",
+      "repos_url": "https://api.github.com/users/droidmonkey/repos",
+      "events_url": "https://api.github.com/users/droidmonkey/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/droidmonkey/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "13f56db73e166368129fbbdfccb318875ab95c39",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/13f56db73e166368129fbbdfccb318875ab95c39",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/13f56db73e166368129fbbdfccb318875ab95c39"
+      }
+    ]
+  },
+  {
+    "sha": "13f56db73e166368129fbbdfccb318875ab95c39",
+    "node_id": "C_kwDOAySVmtoAKDEzZjU2ZGI3M2UxNjYzNjgxMjlmYmJkZmNjYjMxODg3NWFiOTVjMzk",
+    "commit": {
+      "author": {
+        "name": "Janek Bevendorff",
+        "email": "janek@keepassxc.org",
+        "date": "2026-10-26T10:04:06Z"
+      },
+      "committer": {
+        "name": "Janek Bevendorff",
+        "email": "janek@jbev.net",
+        "date": "2026-11-04T14:58:29Z"
+      },
+      "message": "Reject KeeShare references without <Group>\n\nReject KeeShare references without a UUID and prevent synchronous reentry during import. A missing UUID previously got assigned a random UUID on each parse, causing equality checks to evaluate to false. During the merge, group removal signals could then trigger a nested import, leading to recursive destruction and use-after-free.\n\nReferences without a <Group> are now rejected, nested imports are blocked by reentrance guards, and regression tests are added.\n\nAdditionally fixes file change updates arriving during a running import being silently dropped. These updates are now queue for later execution.",
+      "tree": {
+        "sha": "f3c5898d2aef1ffe6c699a1bbb93f895c4308b72",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/trees/f3c5898d2aef1ffe6c699a1bbb93f895c4308b72"
+      },
+      "url": "https://api.github.com/repos/keepassxreboot/keepassxc/git/commits/13f56db73e166368129fbbdfccb318875ab95c39",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/13f56db73e166368129fbbdfccb318875ab95c39",
+    "html_url": "https://github.com/keepassxreboot/keepassxc/commit/13f56db73e166368129fbbdfccb318875ab95c39",
+    "comments_url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/13f56db73e166368129fbbdfccb318875ab95c39/comments",
+    "author": {
+      "login": "phoerious",
+      "id": 911270,
+      "node_id": "MDQ6VXNlcjkxMTI3MA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/911270?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/phoerious",
+      "html_url": "https://github.com/phoerious",
+      "followers_url": "https://api.github.com/users/phoerious/followers",
+      "following_url": "https://api.github.com/users/phoerious/following{/other_user}",
+      "gists_url": "https://api.github.com/users/phoerious/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/phoerious/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/phoerious/subscriptions",
+      "organizations_url": "https://api.github.com/users/phoerious/orgs",
+      "repos_url": "https://api.github.com/users/phoerious/repos",
+      "events_url": "https://api.github.com/users/phoerious/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/phoerious/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "phoerious",
+      "id": 911270,
+      "node_id": "MDQ6VXNlcjkxMTI3MA==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/911270?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/phoerious",
+      "html_url": "https://github.com/phoerious",
+      "followers_url": "https://api.github.com/users/phoerious/followers",
+      "following_url": "https://api.github.com/users/phoerious/following{/other_user}",
+      "gists_url": "https://api.github.com/users/phoerious/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/phoerious/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/phoerious/subscriptions",
+      "organizations_url": "https://api.github.com/users/phoerious/orgs",
+      "repos_url": "https://api.github.com/users/phoerious/repos",
+      "events_url": "https://api.github.com/users/phoerious/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/phoerious/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "c263a116d96326a07efb3ea9de47f7b917f82687",
+        "url": "https://api.github.com/repos/keepassxreboot/keepassxc/commits/c263a116d96326a07efb3ea9de47f7b917f82687",
+        "html_url": "https://github.com/keepassxreboot/keepassxc/commit/c263a116d96326a07efb3ea9de47f7b917f82687"
+      }
+    ]
+  }
+]
